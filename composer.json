@@ -7,6 +7,11 @@
             "email": "cweiske@php.net",
             "name": "Christian Weiske",
             "role": "Lead"
+        },
+        {
+            "email": "ashnazg@php.net",
+            "name": "Chuck Burgess",
+            "role": "Lead"
         }
     ],
     "autoload": {
